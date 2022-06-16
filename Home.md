@@ -2,7 +2,7 @@ Welcome to the proof-of-concept wiki!
 
 ## Navigeer door deze wiki heen. 
 * 📝 [Debriefing](https://github.com/EmonaSantiago/proof-of-concept/wiki/Debriefing)
-* 📐 [Ontwerp]()
+* 📐 [Ontwerp](https://github.com/EmonaSantiago/proof-of-concept/wiki/Ontwerp)
 * 👀 [Analyse]()
 * 🔨 [Bouwen]()
 * 🔌 [Testen]()
