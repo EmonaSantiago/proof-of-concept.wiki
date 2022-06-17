@@ -4,6 +4,7 @@ Welcome to the proof-of-concept wiki!
 * 📝 [Debriefing](https://github.com/EmonaSantiago/proof-of-concept/wiki/Debriefing)
 * 📐 [Ontwerp](https://github.com/EmonaSantiago/proof-of-concept/wiki/Ontwerp)
 * 👀 [Analyse]()
+* 👀 [Feedback]()
 * 🔨 [Bouwen]()
 * 🔌 [Testen]()
 * 🎁 [Presentatie]()
