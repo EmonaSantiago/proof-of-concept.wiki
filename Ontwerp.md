@@ -7,3 +7,6 @@
 
 
 <img width="600" alt="Schermafbeelding 2022-06-16 om 23 43 19" src="https://user-images.githubusercontent.com/90447045/174171102-4d81c227-1c90-4b8f-9430-c63c8544861b.png">
+
+<img width="500" alt="Schermafbeelding 2022-06-20 om 12 43 58" src="https://user-images.githubusercontent.com/90447045/174585279-42a6b67d-ca46-4578-85f0-46a919a7695b.png">
+
