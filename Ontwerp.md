@@ -25,5 +25,9 @@
 ### Detailpagina 
 <img width="1440" alt="Schermafbeelding 2022-06-29 om 10 50 58" src="https://user-images.githubusercontent.com/90447045/176394811-0caf6b4d-0b1d-48d9-9804-dc0682e2de08.png">
 
+### LOGO we love web sessies
 
+(Would have)
+
+<img width="445" alt="Schermafbeelding 2022-07-06 om 09 41 33" src="https://user-images.githubusercontent.com/90447045/177496839-0f4471a9-ed9b-4918-8e8e-b2a87b92aba8.png">
 
