@@ -21,3 +21,7 @@ Could have:
 
 Would have:
 - Bij de Herosection zou een content filmpje leuk zijn. Was mijn idee, maar kwam niet van pas. 
+- Logo 
+
+<img width="445" alt="Schermafbeelding 2022-07-06 om 09 41 33" src="https://user-images.githubusercontent.com/90447045/177496962-515d589f-4cb7-4188-8eec-c938806810b5.png">
+
